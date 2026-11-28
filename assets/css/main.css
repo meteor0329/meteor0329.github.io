@@ -3633,10 +3633,39 @@ section .hero {
   flex-shrink: 0;
 }
 
-/* 首頁「聯絡我」信箱 GIF 動態圖示 */
-.mail-gif-icon {
-  width: 24px;
-  height: 24px;
-  object-fit: contain;
-  vertical-align: middle;
+/* 首頁「查看作品集(箭頭)」與「聯絡我(信箱)」：Hover 與 Selected 時向右滑動並固定變藍綠色 */
+.hero .btn-ghost i.bi-arrow-right,
+.hero .link-underline i.bi-envelope {
+  display: inline-block;
+  color: inherit;
+  transform: translateX(0px);
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), color 0.35s ease;
 }
+
+/* 滑鼠移過去（hover）或選取/點擊狀態（focus / active）時：固定在右邊 6px 並保持藍綠色 */
+.hero .btn-ghost:hover i.bi-arrow-right,
+.hero .btn-ghost:focus i.bi-arrow-right,
+.hero .btn-ghost:focus-visible i.bi-arrow-right,
+.hero .btn-ghost:active i.bi-arrow-right,
+.hero .btn-ghost.active i.bi-arrow-right,
+.hero .link-underline:hover i.bi-envelope,
+.hero .link-underline:focus i.bi-envelope,
+.hero .link-underline:focus-visible i.bi-envelope,
+.hero .link-underline:active i.bi-envelope,
+.hero .link-underline.active i.bi-envelope {
+  transform: translateX(6px);
+  color: #33c9c9;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
