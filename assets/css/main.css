@@ -3635,8 +3635,8 @@ section .hero {
 
 /* 首頁「聯絡我」信箱 GIF 動態圖示 */
 .mail-gif-icon {
-  width: 30px;
-  height: 30px;
-  vertical-align: -8px;
-  display: inline-block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  vertical-align: middle;
 }
