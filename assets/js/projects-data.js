@@ -6,7 +6,7 @@ const projects = [
   { id: "2-branding", title: "黑鐵板料理", url: "portfolio-2-branding.html", categories: ["all", "branding"] },
   { id: "9-graphic", title: "毛巾印花DIY 體驗視覺設計", url: "portfolio-9-graphic.html", categories: ["all", "graphic"] },
   { id: "2-product", title: "瑞氏巾典-雪納瑞毛巾小偶(狗年)", url: "portfolio-2-product.html", categories: ["all", "product"] },
-  { id: "3-graphic", title: "2018拒當單身狗", url: "portfolio-3-graphic.html", categories: ["all", "graphic"] },
+  { id: "6-product", title: "狗狗旺福春貼", url: "portfolio-6-product.html", categories: ["all", "product"] },
   { id: "3-branding", title: "童言彤語夢想城堡", url: "portfolio-3-branding.html", categories: ["all", "branding"] },
   { id: "5-branding", title: "尋寶遊戲巾險海盜", url: "portfolio-5-branding.html", categories: ["all", "branding"] },
   { id: "2-uiux", title: "強資螺絲工廠", url: "portfolio-2-uiux.html", categories: ["all", "uiux"] },
